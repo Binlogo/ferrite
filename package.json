@@ -1,0 +1,11 @@
+{
+  "name": "ferrite-cli-design",
+  "version": "0.1.0",
+  "description": "The terminal design vocabulary Rust CLIs were missing",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "prebuild": "echo 'Building Ferrite for all providers...'"
+  },
+  "keywords": ["rust", "cli", "design", "terminal", "claude", "skill"],
+  "license": "Apache-2.0"
+}
