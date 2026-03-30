@@ -55,17 +55,26 @@ Ferrite is designed to catch the fingerprints of AI-generated CLI output:
 
 ## Installation
 
-Primary:
+Primary via `skills`:
 
 ```bash
-npx skills add your-handle/ferrite
+npx skills add Binlogo/ferrite
 ```
+
+This follows the `skills.sh` install pattern documented at https://skills.sh/docs.
+
+What users get:
+
+- the Ferrite skill pack installed through the `skills` CLI
+- the `cli-design` skill plus its command/reference files
+- a repository layout that can still be rebuilt locally from `source/` via `node scripts/build.js`
 
 Manual fallback:
 
-1. Copy the generated provider directory you need (`.claude/`, `.cursor/`, `.gemini/`, or `.codex/`).
-2. Place `skills/cli-design/` into your tool's local skills directory.
-3. Keep `source/` as the editable source of truth and rerun `node scripts/build.js` after changes.
+1. Clone this repository.
+2. Copy the generated provider directory you need (`.claude/`, `.cursor/`, `.gemini/`, or `.codex/`).
+3. Place `skills/cli-design/` into your tool's local skills directory.
+4. Treat `source/` as the editable source of truth and rerun `node scripts/build.js` after changes.
 
 ## Usage
 
